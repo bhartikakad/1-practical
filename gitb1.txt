@@ -1,7 +1,1 @@
-hello Good morning
-welcome to file gitb1
-welcome 
-
-welcome to jungle
-new somethings
-new dadatata somethings
+new file add something data
